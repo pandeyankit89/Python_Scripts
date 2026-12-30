@@ -10,3 +10,4 @@
 - [How to run jupyter-lab on Anaconda ?](docs/Running_Jupyter-lab_on_Anaconda.md)
 - [conda CheatSheet](docs/conda-cheatsheet.pdf)
 - [Python Environment Basics](docs/Python_Environment_Basics.md)
+- [Importing Data in Python](docs/Importing_Data_in_Python.md)
